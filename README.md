@@ -1,7 +1,7 @@
 # Git-github-demo
 This Repo is for my Practice purpose.
 <br>
-so there is nothing something work to see.
+so there is no further work.
 <br>
 Author - Anurag Kumar
 <br>
